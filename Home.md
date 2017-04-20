@@ -7,9 +7,6 @@ Android Things is a Google sponsored operating system intended for embedded syst
 # The Peripheral Manager
 One new feature of Android Things is the Peripheral Manager. The PM allows an application writer to perform user-level IO programming for the various low-speed system busses (I2C, I2S, SPI, GPIO, A2D and UART) without having to add any kernel drivers. Layered on the PM is the UPM and MRAA libraries. These libraries provide pre-written open source drivers for many sensors, displays, and effectors that you may hook up to an Android Things device.
 
-# More on UPM and MRAA
-The project home page for UPM is: 
-
 # Trying out the sample code
 To try out the sample code, you will need an Intel Edison or Intel Joule development board as well as some sensors, displays, LEDs or effectors. Details for each sample program may be found in the README.md in the top level and each of the sample program folders.
 
