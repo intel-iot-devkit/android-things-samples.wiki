@@ -1,3 +1,6 @@
+# Android Things Sample Code
+This project is a collection of sample programs using Android Things, the Peripheral Manager, UPM and MRAA are used to painlessly connect to various sensors, displays and effectors. You can use these samples to give you a leg up on developing applications and user-level IO drivers for Android Things.
+
 # What is Android Things
 Android Things is a Google sponsored operating system intended for embedded systems. Android Things is based on Android and includes most of the Android Java APIs and frameworks; you use the same development tools and procedures when writing applications for Android Things.
 
@@ -6,9 +9,6 @@ One new feature of Android Things is the Peripheral Manager. The PM allows an ap
 
 # More on UPM and MRAA
 The project home page for UPM is: 
-
-# Android Things Sample Code
-This project is a collection of sample programs using Android Things, the Peripheral Manager, UPM and MRAA are used to painlessly connect to various sensors, displays and effectors. You can use these samples to give you a leg up on developing applications and user-level IO drivers for Android Things.
 
 # Trying out the sample code
 Here's a picture of an Intel Edison running Android Things and connected to a bunch of Grove devices:
