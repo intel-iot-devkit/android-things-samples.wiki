@@ -11,6 +11,8 @@ One new feature of Android Things is the Peripheral Manager. The PM allows an ap
 The project home page for UPM is: 
 
 # Trying out the sample code
+To try out the sample code, you will need an Intel Edison or Intel Joule development board as well as some sensors, displays, LEDs or effectors. Details for each sample program may be found in the README.md in the top level and each of the sample program folders.
+
 Here's a picture of an Intel Edison running Android Things and connected to a bunch of Grove devices:
 
 ![](https://github.com/intel-iot-devkit/android-things-samples/blob/bjbeare/Documentation/3d_printed_panel_wired.jpg)
