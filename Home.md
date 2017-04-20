@@ -15,10 +15,10 @@ To try out the sample code, you will need an Intel Edison or Intel Joule develop
 
 Here's a picture of an Intel Edison running Android Things and connected to a bunch of Grove devices:
 
-![](https://github.com/intel-iot-devkit/android-things-samples/blob/bjbeare/Documentation/3d_printed_panel_wired.jpg)
+![](https://github.com/intel-iot-devkit/android-things-samples/blob/master/Documentation/3d_printed_panel_wired.jpg)
 
 Note: we 3dprinted that cool panel... you can find the project here: <URL>.
 
 Here's another picture... this one directly connects a button to an Intel Joule device running Android Things... but without a Grove Shield:
 
-![](https://github.com/intel-iot-devkit/android-things-samples/blob/bjbeare/Documentation/Joule_with_button.jpg)
+![](https://github.com/intel-iot-devkit/android-things-samples/blob/master/Documentation/Joule_with_button.jpg)
