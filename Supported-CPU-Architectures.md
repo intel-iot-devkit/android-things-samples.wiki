@@ -1,0 +1,3 @@
+These examples rely on UPM and MRAA for Android Things. The examples are libraries are architecture neutral and can easily be ported to Android Things on any CPU architecture.
+
+At the moment, these libraries are only distributed for Intel Architecture (32bit x86). If you are interested in using UPM and MRAA on other CPU architectures, make a request thru the UPM github at: [https://github.com/intel-iot-devkit/upm](UPM Github)
