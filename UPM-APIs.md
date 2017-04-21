@@ -9,3 +9,6 @@ A list of supported sensors and actuators may be found at:
 Java docs for the APIs may be found at:
 
 * http://iotdk.intel.com/docs/master/upm/java/modules.html
+
+Not all UPM sensors and actuators are deployed in jcenter... we are working on it. You can find the deployed classes at this link:
+* http://jcenter.bintray.com/io/mraa/at/upm/
