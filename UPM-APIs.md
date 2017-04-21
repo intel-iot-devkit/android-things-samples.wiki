@@ -12,3 +12,4 @@ Java docs for the APIs may be found at:
 
 Not all UPM sensors and actuators are deployed in jcenter... we are working on it. You can find the deployed classes at this link:
 * https://jcenter.bintray.com/io/mraa/at/upm/
+* (or) https://mvnrepository.com/artifact/io.mraa.at.upm 
